@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cendres-incandescentes-v1.0.5';
+const CACHE_NAME = 'cendres-incandescentes-v1.1.0';
 const STATIC_ASSETS = [
   '/',
   '/css/variables.css',
@@ -11,6 +11,8 @@ const STATIC_ASSETS = [
   '/js/notification-manager.js',
   '/js/app.js',
   '/Logo-Cendres_Incandescentes-Fond_transparent.png',
+  '/zplace/ZPlace_2026_Final.png',
+  '/zplace/ZPlace_Logo_C.I-Final.png',
   '/manifest.json'
 ];
 

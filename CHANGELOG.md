@@ -1,3 +1,14 @@
+# 3.1.0 (2026-09-14)
+
+### Features
+* **ZEvent 2026:** Ajout de l'édition 2026 (logo `ZPlace_2026_Final.png`) affichée par défaut
+* **Onglets:** Navigation par onglets pour basculer entre l'édition ZEvent 2026 et l'archive 2025, sans recharger la page
+* **Archive 2025:** L'édition précédente (logo, descriptions) reste consultable via l'onglet "ZEvent 2025"
+
+### Technical
+* **UI:** Logique de bascule d'onglets ajoutée dans `ui-manager.js`, gestion générique du clic sur le logo pour n'importe quel onglet actif
+* **CSS:** Nouveaux styles `.tabs` / `.tab-button` dans `components.css`
+
 # 3.0.0-latest (2025-09-07)
 
 ### Security & Performance

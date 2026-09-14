@@ -8,7 +8,8 @@ Le ZEvent est l'un des plus grands événements caritatifs de la communauté gam
 
 ### Fonctionnalités
 - 🎨 Affichage du logo Phoenix en pixel art optimisé
-- 🔒 Serveur sécurisé avec Helmet.js
+- �️ Navigation par onglets entre l'édition ZEvent 2026 (par défaut) et l'archive ZEvent 2025
+- �🔒 Serveur sécurisé avec Helmet.js
 - 🚀 Dockerisé pour un déploiement facile
 - 📱 Interface responsive et moderne
 - 🏥 Endpoint de santé pour le monitoring

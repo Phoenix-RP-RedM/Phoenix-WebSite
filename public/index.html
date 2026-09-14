@@ -10,19 +10,19 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="mobile-web-app-capable" content="yes">
     
-    <title>Cendres Incandescentes - ZEvent 2025</title>
-    <meta name="description" content="Découvrez le projet Cendres Incandescentes (Phoenix Framework) - Notre logo pixel art pour l'événement caritatif ZEvent 2025">
+    <title>Cendres Incandescentes - ZEvent 2026</title>
+    <meta name="description" content="Découvrez le projet Cendres Incandescentes (Phoenix Framework) - Notre logo pixel art pour l'événement caritatif ZEvent 2026 (édition 2025 également disponible)">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Cendres Incandescentes - ZEvent 2025">
-    <meta property="og:description" content="Projet développé avec Phoenix Framework - Logo pixel art pour ZEvent 2025">
+    <meta property="og:title" content="Cendres Incandescentes - ZEvent 2026">
+    <meta property="og:description" content="Projet développé avec Phoenix Framework - Logo pixel art pour ZEvent 2026">
     <meta property="og:image" content="/Logo-Cendres_Incandescentes-Fond_transparent.png">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:title" content="Cendres Incandescentes - ZEvent 2025">
-    <meta property="twitter:description" content="Projet développé avec Phoenix Framework - Logo pixel art pour ZEvent 2025">
+    <meta property="twitter:title" content="Cendres Incandescentes - ZEvent 2026">
+    <meta property="twitter:description" content="Projet développé avec Phoenix Framework - Logo pixel art pour ZEvent 2026">
     <meta property="twitter:image" content="/Logo-Cendres_Incandescentes-Fond_transparent.png">
     
     <!-- PWA Manifest -->
@@ -47,46 +47,93 @@
     <div class="container">
         <header class="header">
             <h1 class="title">🔥 Cendres Incandescentes</h1>
-            <p class="subtitle">Powered by Phoenix Framework • ZEvent 2025</p>
+            <p class="subtitle" id="subtitle">Powered by Phoenix Framework • ZEvent 2026</p>
         </header>
+
+        <nav class="tabs" role="tablist" aria-label="Édition ZEvent">
+            <button type="button" class="tab-button active" data-tab="2026" role="tab" aria-selected="true" aria-controls="tab-2026">ZEvent 2026</button>
+            <button type="button" class="tab-button" data-tab="2025" role="tab" aria-selected="false" aria-controls="tab-2025">ZEvent 2025</button>
+        </nav>
         
         <main class="main-content">
-            <div class="logo-container" id="logoContainer">
-                <img src="/zplace/ZPlace_Logo_C.I-Final.png" 
-                     alt="Logo Cendres Incandescentes - Pixel Art ZEvent 2025" 
-                     class="logo"
-                     loading="eager"
-                     decoding="async">
+            <div class="tab-panel active" data-tab="2026" id="tab-2026" role="tabpanel">
+                <div class="logo-container" id="logoContainer">
+                    <img src="/zplace/ZPlace_2026_Final.png" 
+                         alt="Logo Cendres Incandescentes - Pixel Art ZEvent 2026" 
+                         class="logo"
+                         loading="eager"
+                         decoding="async">
+                </div>
+                
+                <!-- Description du projet -->
+                <section class="description">
+                    <h3>🎮 À propos du projet</h3>
+                    <p>
+                        <strong>Cendres Incandescentes</strong> est un projet de serveur RP RDR II entièrement développé avec 
+                        notre framework maison <strong>Phoenix</strong>. Nous approchons de notre but.
+                    </p>
+                </section>
+                
+                <!-- Description technique -->
+                <section class="description">
+                    <h3>⚡ Phoenix Framework</h3>
+                    <p>
+                        Derrière le nom de code <strong>Phoenix</strong> se cache notre écosystème technologique 
+                        complet : un framework robuste, des outils de développement avancés et une architecture 
+                        technologique à la pointe qui nous permet de créer un univers immersif et respectueux du matériel de base.
+                    </p>
+                </section>
+                
+                <!-- Section ZEvent -->
+                <section class="description">
+                    <h3>🎯 ZEvent 2026 "The last tour"</h3>
+                    <p>
+                        Le projet <strong>Cendres Incandescentes</strong> participe fièrement au <strong>ZEvent 2026</strong>, 
+                        le plus grand événement caritatif français organisé par des streamers et qui à récolté plus de 32M€. Notre logo pixel art 
+                        contribue à cette belle initiative de solidarité et de générosité. Il pleut, mais nous sommes fiers d'avoir connu et vécu cet evenement magnifique.
+                        Merci pour ces 10 editions !
+                    </p>
+                </section>
             </div>
-            
-            <!-- Description du projet -->
-            <section class="description">
-                <h3>🎮 À propos du projet</h3>
-                <p>
-                    <strong>Cendres Incandescentes</strong> est un projet de serveur RP RDR II entièrement développé avec 
-                    notre framework maison <strong>Phoenix</strong>.
-                </p>
-            </section>
-            
-            <!-- Description technique -->
-            <section class="description">
-                <h3>⚡ Phoenix Framework</h3>
-                <p>
-                    Derrière le nom de code <strong>Phoenix</strong> se cache notre écosystème technologique 
-                    complet : un framework robuste, des outils de développement avancés et une architecture 
-                    technologique à la pointe qui nous permet de créer un univers immersif et respectueux du matériel de base.
-                </p>
-            </section>
-            
-            <!-- Section ZEvent -->
-            <section class="description">
-                <h3>🎯 ZEvent 2025</h3>
-                <p>
-                    Le projet <strong>Cendres Incandescentes</strong> participe fièrement au <strong>ZEvent 2025</strong>, 
-                    le plus grand événement caritatif français organisé par des streamers. Notre logo pixel art 
-                    contribue à cette belle initiative de solidarité et de générosité.
-                </p>
-            </section>
+
+            <div class="tab-panel" data-tab="2025" id="tab-2025" role="tabpanel" hidden>
+                <div class="logo-container" id="logoContainer2025">
+                    <img src="/zplace/ZPlace_Logo_C.I-Final.png" 
+                         alt="Logo Cendres Incandescentes - Pixel Art ZEvent 2025" 
+                         class="logo"
+                         loading="lazy"
+                         decoding="async">
+                </div>
+                
+                <!-- Description du projet -->
+                <section class="description">
+                    <h3>🎮 À propos du projet</h3>
+                    <p>
+                        <strong>Cendres Incandescentes</strong> est un projet de serveur RP RDR II entièrement développé avec 
+                        notre framework maison <strong>Phoenix</strong>.
+                    </p>
+                </section>
+                
+                <!-- Description technique -->
+                <section class="description">
+                    <h3>⚡ Phoenix Framework</h3>
+                    <p>
+                        Derrière le nom de code <strong>Phoenix</strong> se cache notre écosystème technologique 
+                        complet : un framework robuste, des outils de développement avancés et une architecture 
+                        technologique à la pointe qui nous permet de créer un univers immersif et respectueux du matériel de base.
+                    </p>
+                </section>
+                
+                <!-- Section ZEvent -->
+                <section class="description">
+                    <h3>🎯 ZEvent 2025</h3>
+                    <p>
+                        Le projet <strong>Cendres Incandescentes</strong> a participé fièrement au <strong>ZEvent 2025</strong>, 
+                        le plus grand événement caritatif français organisé par des streamers. Notre logo pixel art 
+                        a contribué à cette belle initiative de solidarité et de générosité.
+                    </p>
+                </section>
+            </div>
             
             <!-- Call to action -->
             <div class="links">
@@ -101,9 +148,10 @@
         
         <footer class="footer">
             <p id="timestamp">Dernière mise à jour : Loading...</p>
-            <p>🎯 Soutien à ZEvent 2025 • Made with Phoenix Framework</p>
+            <p>🎯 Soutien à ZEvent • Made with Phoenix Framework</p>
         </footer>
     </div>
+
     
     <!-- Indicateur de connexion -->
     <div id="connectionStatus" class="offline-indicator"></div>
